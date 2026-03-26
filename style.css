@@ -1,0 +1,174 @@
+/* =========================
+   GENERAL STYLES
+   ========================= */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0a0a0a;
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #111;
+    padding: 20px;
+    border-bottom: 2px solid red;
+}
+
+.navbar h2 {
+    margin: 0;
+    color: red;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin: 0;
+}
+
+.links {
+    margin-top: 15px;
+}
+
+.links a {
+    margin: 0 15px;
+    color: red;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.links a:hover {
+    color: white;
+}
+
+.hero button {
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: red;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+.hero button:hover {
+    background: darkred;
+}
+
+/* ABOUT */
+.about {
+    padding: 50px 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.about h2 {
+    color: red;
+}
+
+/* PROJECTS */
+.projects {
+    padding: 50px 20px;
+    background: #111;
+    text-align: center;
+}
+
+.project-card {
+    max-width: 800px;
+    margin: 20px auto;
+    background: #0a0a0a;
+    padding: 20px;
+    border: 1px solid #222;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: scale(1.03);
+    border-color: red;
+}
+
+.project-card a {
+    color: red;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 10px;
+    transition: color 0.3s;
+}
+
+.project-card a:hover {
+    color: white;
+}
+
+/* SKILLS */
+.skills {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.skills h2 {
+    color: red;
+}
+
+/* CONTACT */
+.contact {
+    padding: 50px 20px;
+    background: #111;
+    text-align: center;
+}
+
+.contact h2 {
+    color: red;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .links a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .hero button {
+        width: 80%;
+        padding: 12px 0;
+    }
+
+    .project-card {
+        width: 90%;
+        padding: 15px;
+    }
+
+    .about, .skills, .contact {
+        padding: 30px 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero button {
+        width: 100%;
+    }
+
+    .links a {
+        font-size: 16px;
+    }
+
+    .project-card {
+        padding: 12px;
+    }
+}
